@@ -1,0 +1,212 @@
+[
+  {
+    "target": "HIP34946",
+    "split": "cal",
+    "url": "http://blpd13.ssl.berkeley.edu/ETZ/AGBT17A_999_89/GUPPI/BLP04/blc04_guppi_57934_60780_HIP34946_0003.gpuspec.0000.fil",
+    "utc": "2017-06-30 16:53:00"
+  },
+  {
+    "target": "HIP35194",
+    "split": "train",
+    "url": "http://blpd13.ssl.berkeley.edu/ETZ/AGBT17A_999_89/GUPPI/BLP04/blc04_guppi_57934_61487_HIP35194_0005.gpuspec.0000.fil",
+    "utc": "2017-06-30 17:04:47"
+  },
+  {
+    "target": "HIP35277",
+    "split": "cal",
+    "url": "http://blpd13.ssl.berkeley.edu/ETZ/AGBT17A_999_89/GUPPI/BLP04/blc04_guppi_57934_62195_HIP35277_0007.gpuspec.0000.fil",
+    "utc": "2017-06-30 17:16:35"
+  },
+  {
+    "target": "HIP35821",
+    "split": "train",
+    "url": "http://blpd13.ssl.berkeley.edu/ETZ/AGBT17A_999_89/GUPPI/BLP04/blc04_guppi_57934_60425_HIP35821_0002.gpuspec.0000.fil",
+    "utc": "2017-06-30 16:47:05"
+  },
+  {
+    "target": "HIP43091",
+    "split": "train",
+    "url": "http://blpd13.ssl.berkeley.edu/ETZ/AGBT17A_999_89/GUPPI/BLP04/blc04_guppi_57934_62960_HIP43091_0009.gpuspec.0000.fil",
+    "utc": "2017-06-30 17:29:20"
+  },
+  {
+    "target": "HIP43213",
+    "split": "train",
+    "url": "http://blpd13.ssl.berkeley.edu/ETZ/AGBT17A_999_89/GUPPI/BLP04/blc04_guppi_57934_63644_HIP43213_0011.gpuspec.0000.fil",
+    "utc": "2017-06-30 17:40:44"
+  },
+  {
+    "target": "HIP43279",
+    "split": "train",
+    "url": "http://blpd13.ssl.berkeley.edu/ETZ/AGBT17A_999_89/GUPPI/BLP04/blc04_guppi_57934_64331_HIP43279_0013.gpuspec.0000.fil",
+    "utc": "2017-06-30 17:52:11"
+  },
+  {
+    "target": "HIP43852",
+    "split": "cal",
+    "url": "http://blpd13.ssl.berkeley.edu/ETZ/AGBT17A_999_89/GUPPI/BLP04/blc04_guppi_57934_62619_HIP43852_0008.gpuspec.0000.fil",
+    "utc": "2017-06-30 17:23:39"
+  },
+  {
+    "target": "HIP46314",
+    "split": "cal",
+    "url": "http://blpd13.ssl.berkeley.edu/ETZ/AGBT17A_999_89/GUPPI/BLP04/blc04_guppi_57934_65034_HIP46314_0015.gpuspec.0000.fil",
+    "utc": "2017-06-30 18:03:54"
+  },
+  {
+    "target": "HIP46493",
+    "split": "cal",
+    "url": "http://blpd13.ssl.berkeley.edu/ETZ/AGBT17A_999_89/GUPPI/BLP04/blc04_guppi_57934_65721_HIP46493_0017.gpuspec.0000.fil",
+    "utc": "2017-06-30 18:15:21"
+  },
+  {
+    "target": "HIP46583",
+    "split": "train",
+    "url": "http://blpd13.ssl.berkeley.edu/ETZ/AGBT17A_999_89/GUPPI/BLP04/blc04_guppi_57934_66405_HIP46583_0019.gpuspec.0000.fil",
+    "utc": "2017-06-30 18:26:45"
+  },
+  {
+    "target": "HIP47080",
+    "split": "train",
+    "url": "http://blpd13.ssl.berkeley.edu/ETZ/AGBT17A_999_89/GUPPI/BLP04/blc04_guppi_57934_64689_HIP47080_0014.gpuspec.0000.fil",
+    "utc": "2017-06-30 17:58:09"
+  },
+  {
+    "target": "HIP48574",
+    "split": "cal",
+    "url": "http://blpd13.ssl.berkeley.edu/ETZ/AGBT17A_999_89/GUPPI/BLP04/blc04_guppi_57934_67207_HIP48574_0021.gpuspec.0000.fil",
+    "utc": "2017-06-30 18:40:07"
+  },
+  {
+    "target": "HIP48592",
+    "split": "cal",
+    "url": "http://blpd13.ssl.berkeley.edu/ETZ/AGBT17A_999_89/GUPPI/BLP04/blc04_guppi_57934_67879_HIP48592_0023.gpuspec.0000.fil",
+    "utc": "2017-06-30 18:51:19"
+  },
+  {
+    "target": "HIP48602",
+    "split": "train",
+    "url": "http://blpd13.ssl.berkeley.edu/ETZ/AGBT17A_999_89/GUPPI/BLP04/blc04_guppi_57934_68554_HIP48602_0025.gpuspec.0000.fil",
+    "utc": "2017-06-30 19:02:34"
+  },
+  {
+    "target": "HIP49127",
+    "split": "train",
+    "url": "http://blpd13.ssl.berkeley.edu/ETZ/AGBT17A_999_89/GUPPI/BLP04/blc04_guppi_57934_66871_HIP49127_0020.gpuspec.0000.fil",
+    "utc": "2017-06-30 18:34:31"
+  },
+  {
+    "target": "HIP49280",
+    "split": "train",
+    "url": "http://blpd13.ssl.berkeley.edu/ETZ/AGBT17A_999_89/GUPPI/BLP04/blc04_guppi_57934_69247_HIP49280_0027.gpuspec.0000.fil",
+    "utc": "2017-06-30 19:14:07"
+  },
+  {
+    "target": "HIP49335",
+    "split": "train",
+    "url": "http://blpd13.ssl.berkeley.edu/ETZ/AGBT17A_999_89/GUPPI/BLP04/blc04_guppi_57934_69922_HIP49335_0029.gpuspec.0000.fil",
+    "utc": "2017-06-30 19:25:22"
+  },
+  {
+    "target": "HIP49390",
+    "split": "train",
+    "url": "http://blpd13.ssl.berkeley.edu/ETZ/AGBT17A_999_89/GUPPI/BLP04/blc04_guppi_57934_70595_HIP49390_0031.gpuspec.0000.fil",
+    "utc": "2017-06-30 19:36:35"
+  },
+  {
+    "target": "HIP49986",
+    "split": "cal",
+    "url": "http://blpd13.ssl.berkeley.edu/ETZ/AGBT17A_999_89/GUPPI/BLP04/blc04_guppi_57934_68907_HIP49986_0026.gpuspec.0000.fil",
+    "utc": "2017-06-30 19:08:27"
+  },
+  {
+    "target": "HIP53355",
+    "split": "train",
+    "url": "http://blpd13.ssl.berkeley.edu/ETZ/AGBT17A_999_89/GUPPI/BLP04/blc04_guppi_57934_71340_HIP53355_0033.gpuspec.0000.fil",
+    "utc": "2017-06-30 19:49:00"
+  },
+  {
+    "target": "HIP53370",
+    "split": "train",
+    "url": "http://blpd13.ssl.berkeley.edu/ETZ/AGBT17A_999_89/GUPPI/BLP04/blc04_guppi_57934_72012_HIP53370_0035.gpuspec.0000.fil",
+    "utc": "2017-06-30 20:00:12"
+  },
+  {
+    "target": "HIP53417",
+    "split": "train",
+    "url": "http://blpd13.ssl.berkeley.edu/ETZ/AGBT17A_999_89/GUPPI/BLP04/blc04_guppi_57934_72682_HIP53417_0037.gpuspec.0000.fil",
+    "utc": "2017-06-30 20:11:22"
+  },
+  {
+    "target": "HIP53985",
+    "split": "train",
+    "url": "http://blpd13.ssl.berkeley.edu/ETZ/AGBT17A_999_89/GUPPI/BLP04/blc04_guppi_57934_71002_HIP53985_0032.gpuspec.0000.fil",
+    "utc": "2017-06-30 19:43:22"
+  },
+  {
+    "target": "HIP54172",
+    "split": "train",
+    "url": "http://blpd13.ssl.berkeley.edu/ETZ/AGBT17A_999_89/GUPPI/BLP04/blc04_guppi_57934_73465_HIP54172_0039.gpuspec.0000.fil",
+    "utc": "2017-06-30 20:24:25"
+  },
+  {
+    "target": "HIP54315",
+    "split": "train",
+    "url": "http://blpd13.ssl.berkeley.edu/ETZ/AGBT17A_999_89/GUPPI/BLP04/blc04_guppi_57934_74136_HIP54315_0041.gpuspec.0000.fil",
+    "utc": "2017-06-30 20:35:36"
+  },
+  {
+    "target": "HIP54677",
+    "split": "cal",
+    "url": "http://blpd13.ssl.berkeley.edu/ETZ/AGBT17A_999_89/GUPPI/BLP04/blc04_guppi_57934_73127_HIP54677_0038.gpuspec.0000.fil",
+    "utc": "2017-06-30 20:18:47"
+  },
+  {
+    "target": "HIP54782",
+    "split": "cal",
+    "url": "http://blpd13.ssl.berkeley.edu/ETZ/AGBT17A_999_89/GUPPI/BLP04/blc04_guppi_57934_74801_HIP54782_0043.gpuspec.0000.fil",
+    "utc": "2017-06-30 20:46:41"
+  },
+  {
+    "target": "HIP60018",
+    "split": "test",
+    "url": "http://blpd13.ssl.berkeley.edu/ETZ/AGBT17A_999_92/GUPPI/BLP04/blc04_guppi_57940_83622_HIP60018_0005.gpuspec.0000.fil",
+    "utc": "2017-07-06 23:13:42"
+  },
+  {
+    "target": "HIP60050",
+    "split": "test",
+    "url": "http://blpd13.ssl.berkeley.edu/ETZ/AGBT17A_999_92/GUPPI/BLP04/blc04_guppi_57940_84350_HIP60050_0007.gpuspec.0000.fil",
+    "utc": "2017-07-06 23:25:50"
+  },
+  {
+    "target": "HIP60093",
+    "split": "test",
+    "url": "http://blpd13.ssl.berkeley.edu/ETZ/AGBT17A_999_92/GUPPI/BLP04/blc04_guppi_57940_85063_HIP60093_0009.gpuspec.0000.fil",
+    "utc": "2017-07-06 23:37:43"
+  },
+  {
+    "target": "HIP60759",
+    "split": "test",
+    "url": "http://blpd13.ssl.berkeley.edu/ETZ/AGBT17A_999_92/GUPPI/BLP04/blc04_guppi_57940_83257_HIP60759_0004.gpuspec.0000.fil",
+    "utc": "2017-07-06 23:07:37"
+  },
+  {
+    "target": "HIP62336",
+    "split": "test",
+    "url": "http://blpd13.ssl.berkeley.edu/ETZ/AGBT17A_999_92/GUPPI/BLP04/blc04_guppi_57940_85823_HIP62336_0011.gpuspec.0000.fil",
+    "utc": "2017-07-06 23:50:23"
+  },
+  {
+    "target": "HIP62501",
+    "split": "test",
+    "url": "http://blpd13.ssl.berkeley.edu/ETZ/AGBT17A_999_92/GUPPI/BLP04/blc04_guppi_57941_00146_HIP62501_0013.gpuspec.0000.fil",
+    "utc": "2017-07-07 00:02:26"
+  },
+  {
+    "target": "HIP63121",
+    "split": "test",
+    "url": "http://blpd13.ssl.berkeley.edu/ETZ/AGBT17A_999_92/GUPPI/BLP04/blc04_guppi_57940_85455_HIP63121_0010.gpuspec.0000.fil",
+    "utc": "2017-07-06 23:44:15"
+  }
+]
