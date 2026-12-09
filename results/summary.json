@@ -1,0 +1,105 @@
+{
+  "controls": 1792,
+  "injected": 1792,
+  "false_alerts": 17,
+  "targets": [
+    "HIP60018",
+    "HIP60050",
+    "HIP60093",
+    "HIP60759",
+    "HIP62336",
+    "HIP62501",
+    "HIP63121"
+  ],
+  "family_sizes": {
+    "steady": 896,
+    "intermittent": 896
+  },
+  "matched": {
+    "turbo": {
+      "steady": 688,
+      "intermittent": 283,
+      "total": 971,
+      "wrong_track": 33
+    },
+    "templates": {
+      "steady": 738,
+      "intermittent": 453,
+      "total": 1191,
+      "wrong_track": 67
+    },
+    "learned": {
+      "steady": 760,
+      "intermittent": 367,
+      "total": 1127,
+      "wrong_track": 62
+    }
+  },
+  "calibration_thresholds_on_test": {
+    "turbo": {
+      "false_alerts": 19,
+      "recovered": 979
+    },
+    "templates": {
+      "false_alerts": 11,
+      "recovered": 1154
+    },
+    "learned": {
+      "false_alerts": 14,
+      "recovered": 1117
+    }
+  },
+  "paired": {
+    "turbo": {
+      "only_first": 194,
+      "only_second": 38,
+      "both": 933,
+      "neither": 627
+    },
+    "templates": {
+      "only_first": 89,
+      "only_second": 153,
+      "both": 1038,
+      "neither": 512
+    }
+  },
+  "paired_ci_percentage_points": {
+    "turbo": [
+      3.6816406249999956,
+      15.401785714285715
+    ],
+    "templates": [
+      -8.14732142857143,
+      0.22460937499999684
+    ]
+  },
+  "by_target": {
+    "turbo": [
+      147,
+      146,
+      142,
+      142,
+      135,
+      129,
+      130
+    ],
+    "templates": [
+      173,
+      183,
+      168,
+      168,
+      165,
+      162,
+      172
+    ],
+    "learned": [
+      163,
+      167,
+      162,
+      159,
+      159,
+      156,
+      161
+    ]
+  }
+}

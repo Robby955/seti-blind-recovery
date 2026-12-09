@@ -178,7 +178,7 @@ def plot(s, path):
             color=COLORS[m],
             label=NAMES[m],
         )
-        ax.bar_label(bars, fmt="%.0f", padding=3, fontsize=9, color="#273b4c")
+        ax.bar_label(bars, fmt="%.1f", padding=3, fontsize=9, color="#273b4c")
     ax.set(
         xticks=range(3),
         xticklabels=["All signals", "Steady", "Intermittent"],
